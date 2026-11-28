@@ -1,5 +1,5 @@
-const buttonAll = document.getElementById("copyAllButton")
-
+const buttonAll = document.getElementById("copyAllButton");
+console.log(buttonAll);
 buttonAll.addEventListener("click", () =>{
   const copyAll = document.querySelectorAll("#cameraScannerResults scan-result");
   const copyVal = Array.from(copyAll).map(copyOne => {
