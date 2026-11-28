@@ -1,3 +1,4 @@
+console.log("Hello World");
 const buttonAll = document.getElementById("copyAllButton");
 console.log(buttonAll);
 buttonAll.addEventListener("click", () =>{
