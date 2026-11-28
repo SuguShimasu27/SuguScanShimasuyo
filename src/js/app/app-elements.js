@@ -14,7 +14,7 @@ export function getAppElements() {
 
     cameraScannerEl: getRequiredElement('camera-scanner'),
     cameraScannerResultsEl: getRequiredElement('#cameraScannerResults'),
-
+    copyAllButtonEl: getRequiredElement('#copyAllButton'),
     fileScannerEl: getRequiredElement('file-scanner'),
     fileScannerResultsEl: getRequiredElement('#fileScannerResults'),
 
