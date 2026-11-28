@@ -75,7 +75,7 @@ export function createBarcodeDetectionController({
     // });
     // const combineScan = mapResults.join('\n');
     // console.log(combineScan);
-    await navigator.clipboard.writeText(combineResults);
+    await navigator.clipboard.writeText(combinedResults);
   }
 
   cameraScannerEl.addEventListener('barcode-detect-success', handleBarcodeDetectSuccess);
