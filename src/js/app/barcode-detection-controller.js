@@ -27,7 +27,6 @@ export function createBarcodeDetectionController({
   fileScannerResultsEl,
   historyEl
 
-  console.log('Copy All listener is being attached');
 }) {
   async function handleBarcodeDetectSuccess(evt) {
     const { barcodeValue, source } = evt.detail;
