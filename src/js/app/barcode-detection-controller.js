@@ -18,12 +18,16 @@ import { getSettings } from '../features/settings/settings-storage.js';
  * @returns {Function} A function that removes the controller's event listeners.
  */
 export function createBarcodeDetectionController({
+  
   cameraScannerEl,
   cameraScannerResultsEl,
+  
   copyAllButtonEl,
   fileScannerEl,
   fileScannerResultsEl,
   historyEl
+
+  console.log('Copy All listener is being attached');
 }) {
   async function handleBarcodeDetectSuccess(evt) {
     const { barcodeValue, source } = evt.detail;
