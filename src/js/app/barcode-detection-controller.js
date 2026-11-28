@@ -62,7 +62,7 @@ export function createBarcodeDetectionController({
     });
     const moreResultsArray = Array.from(moreResults);
     const mapResults = moreResultsArray.map((moreScan) => {
-      return moreScan.value
+      return moreScan.getAttribute(value)
     });
     const combineScan = mapResults.join('\n');
     console.log(combineScan);
