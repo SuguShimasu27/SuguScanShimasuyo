@@ -57,16 +57,25 @@ export function createBarcodeDetectionController({
   async function handleButtonClick ()  {
     
     const moreResults = cameraScannerResultsEl.querySelectorAll('scan-result');
-    moreResults.forEach((moreScan) => {
-      console.log(moreScan.textContent);
+    const resultsArray = Array.from(moreResults);
+    const resultsDetails = resultsArray.map((result) =>{
+      const resultID = result.getAttribute('value');
+      const resultTime = result.shadowRoot.querySelector('.result__datetime').textContent;
+
+      return `${resultID}-${resultTime}`;
     });
-    const moreResultsArray = Array.from(moreResults);
-    const mapResults = moreResultsArray.map((moreScan) => {
-      return moreScan.getAttribute(value)
-    });
-    const combineScan = mapResults.join('\n');
-    console.log(combineScan);
-    await navigator.clipboard.writeText(combineScan);
+    const combinedResults = resultsDetails.join('\n');
+    console.log(combinedResults);
+    // moreResults.forEach((moreScan) => {
+    //   console.log(moreScan.textContent);
+    // });
+    // const moreResultsArray = Array.from(moreResults);
+    // const mapResults = moreResultsArray.map((moreScan) => {
+    //   return moreScan.getAttribute(value)
+    // });
+    // const combineScan = mapResults.join('\n');
+    // console.log(combineScan);
+    await navigator.clipboard.writeText(combineResults);
   }
 
   cameraScannerEl.addEventListener('barcode-detect-success', handleBarcodeDetectSuccess);
