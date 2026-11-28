@@ -12,6 +12,7 @@ export async function bootstrap() {
     tabsEl,
     cameraScannerEl,
     cameraScannerResultsEl,
+    copyAllButtonEl,
     fileScannerEl,
     fileScannerResultsEl,
     historyEl,
@@ -73,6 +74,7 @@ export async function bootstrap() {
   createBarcodeDetectionController({
     cameraScannerEl,
     cameraScannerResultsEl,
+    copyAllButtonEl,
     fileScannerEl,
     fileScannerResultsEl,
     historyEl
