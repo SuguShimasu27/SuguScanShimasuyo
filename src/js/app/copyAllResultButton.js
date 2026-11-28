@@ -9,6 +9,5 @@ buttonAll.addEventListener("click", () =>{
     
   });
   const end = copyVal.join("\n");
-  console.log(end)
   navigator.clipboard.writeText(end);
 });
