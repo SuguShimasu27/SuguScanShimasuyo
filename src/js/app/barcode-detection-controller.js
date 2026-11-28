@@ -20,6 +20,7 @@ import { getSettings } from '../features/settings/settings-storage.js';
 export function createBarcodeDetectionController({
   cameraScannerEl,
   cameraScannerResultsEl,
+  copyAllButtonEl,
   fileScannerEl,
   fileScannerResultsEl,
   historyEl
@@ -50,8 +51,23 @@ export function createBarcodeDetectionController({
 
     triggerScanEffects({ success: false });
   }
+  async function handleButtonClick ()  {
+    
+    const moreResults = cameraScannerResultsEl.querySelectorAll('scan-result');
+    moreResults.forEach((moreScan) => {
+      console.log(moreScan.textContent);
+    });
+    const moreResultsArray = Array.from(moreResults);
+    const mapResults = moreResultsArray.map((moreScan) => {
+      return moreScan.textContent
+    });
+    const combineScan = mapResults.join('\n');
+    console.log(combineScan);
+    await navigator.clipboard.writeText(combineScan);
+  }
 
   cameraScannerEl.addEventListener('barcode-detect-success', handleBarcodeDetectSuccess);
+  copyAllButtonEl.addEventListener('click', handleButtonClick);
   fileScannerEl.addEventListener('barcode-detect-success', handleBarcodeDetectSuccess);
   fileScannerEl.addEventListener('barcode-detect-error', handleBarcodeDetectError);
 
