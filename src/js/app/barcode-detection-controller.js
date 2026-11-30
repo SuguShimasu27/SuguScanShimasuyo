@@ -59,10 +59,10 @@ export function createBarcodeDetectionController({
     const moreResults = cameraScannerResultsEl.querySelectorAll('scan-result');
     const resultsArray = Array.from(moreResults);
     const resultsDetails = resultsArray.map((result) =>{
-      const resultID = result.shadowRoot.querySelector('.result__datetime').textContent;
+      const resultID = result.shadowRoot.querySelector('.result__item').textContent;
       const resultTime = result.shadowRoot.querySelector('.result__datetime').textContent;
 
-      return `${resultID}-${resultTime}`;
+      return `${resultID$}\t{resultTime}`;
     });
     const combinedResults = resultsDetails.join('\n');
     console.log(combinedResults);
