@@ -62,7 +62,7 @@ export function createBarcodeDetectionController({
       const resultID = result.getAttribute('value');
       const resultTime = result.shadowRoot.querySelector('.result__datetime').textContent;
 
-      return `${resultID}\t{resultTime}`;
+      return `${resultID}\t${resultTime}`;
     });
     const combinedResults = resultsDetails.join('\n');
     console.log(combinedResults);
