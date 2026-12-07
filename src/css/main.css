@@ -36,7 +36,7 @@
   --accent-s: 98.36%;
   --accent-l: 52.16%;
   --accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
-  --background-body: #28708a;
+  --background-body: #ffffff;
   --background-alt: #f7f7f7;
   --background: #21596e;
   --background-input: #ffffff;
