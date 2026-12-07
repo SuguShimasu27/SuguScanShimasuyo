@@ -3,7 +3,7 @@
   --font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 
   /* Color variables */
-  /*
+  
   --accent-h: 217.75deg;
   --accent-s: 98.36%;
   --accent-l: 52.16%;
@@ -30,14 +30,14 @@
   --alert-background: #ffffff;
   --alert-foreground: var(--text-main);
   --highlight: #ffff99;
-  */
   
+  /*
   --accent-h: 217.75deg;
   --accent-s: 98.36%;
   --accent-l: 52.16%;
   --accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
   --background-body: #cce5f0;
-  --background-alt: #6badc9;
+  --background-alt: #ffffff;
   --background: #abc9d6;
   --background-input: #ffffff;
   --text-main: #000000;
@@ -58,7 +58,7 @@
   --alert-background: #468fab;
   --alert-foreground: var(--text-main);
   --highlight: #468fab;
-
+  */
   
   /* Other variables */
   --body-max-width: 64rem;
